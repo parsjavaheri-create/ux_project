@@ -1,7 +1,7 @@
 <p align="center">
-    <img src="logo.png"> width= "120" />
+    <img src="logo.png" width= "120" />
 </p>
-# <App Popcorn>Popcorn<Favorite movie finder>
+# <App Popcorn>Popcorn app<Favorite movie finder>
 
 Parsa Javaheri  
 Android

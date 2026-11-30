@@ -1,7 +1,8 @@
 <p align="center">
     <img src="logo.png" width= "150" />
 </p>
-# <App Popcorn>Popcorn app<Favorite movie finder>
+
+# Popcorn app
 
 Parsa Javaheri  
 Android

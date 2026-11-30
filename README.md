@@ -1,7 +1,11 @@
-# <App Popcorn>: <Favorite movie finder>
+<p align="center">
+    <img src="logo.png"> width= "120" />
+</p>
+# <App Popcorn>Popcorn<Favorite movie finder>
 
 Parsa Javaheri  
 Android
+
 Figma design file: https://www.figma.com/design/UMzLKJgizUMUy6qt9gWAzW/UX-project?node-id=0-1&t=XrNAYTi3AFufVkzy-1
 
 FigJam research board: <link, "anyone with the link can view">

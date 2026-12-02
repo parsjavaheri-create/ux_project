@@ -9,7 +9,7 @@ Android
 
 Figma design file: https://www.figma.com/design/UMzLKJgizUMUy6qt9gWAzW/UX-project?node-id=0-1&t=XrNAYTi3AFufVkzy-1
 
-FigJam research board: <link, "anyone with the link can view">
+FigJam research board: https://www.figma.com/board/xuv5HA3dU7vgrC1PGWlZT1/UX-Project?node-id=0-1&t=MPBm70rzQr9rxnun-1
 Prototype: <link, from step 6>
 
 ## The idea in one sentence

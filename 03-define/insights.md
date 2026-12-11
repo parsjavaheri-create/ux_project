@@ -21,4 +21,4 @@ Right about: Friend groups struggle with decision fatigue when choosing a movie 
 Wrong about: Assuming users only needed a poster and short synopsis to swipe—participants consistently wanted runtime and an on-demand trailer before committing to a like.
 
 ## AI use in this step
-Gemini · Used lightly to format and polish the wording of my own research notes · All participant interviews, affinity map clusters, and final design decisions were done manually without AI.
+Gemini: Sracture 

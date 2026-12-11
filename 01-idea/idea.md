@@ -1,23 +1,23 @@
 # Step 1 · My app idea
 
 ## Working title
-<Popcorn>
+Popcprn
 
 ## The idea in one sentence
-<App> helps <who> to <task> when <situation>.
+App helps you to find your movie to watch.
 
 ## Who it is for
-- User group: <all types of people can use this app>
-- Where I can find five of them: <You can find it on a Figma prototype>
-- Their device and situation: <Phone>
+- User group: All types of people can easily use the app.
+- Where I can find five of them: You can access it on the Figma prototype
+- Their device and situation: Phone 
 
 ## The problem (my hypothesis)
 I believe older people struggle with my app when they are not use to technology,
 because they need to understand how it works first, for this problem i will add a simple tutorial.
-I will know I am right if, in interviews, they <the evidence I expect to hear or see>.
+I will know I am right if, in interviews.
 
 ## Platform and why
-< Android > because <I prefer Android because it is more open to work on>.
+Android: Because I prefer Android; it is more user-friendly.
 
 ## Out of scope: what my app will NOT do
 1. Will not show under-rated movies.
@@ -25,4 +25,4 @@ I will know I am right if, in interviews, they <the evidence I expect to hear or
 
 
 ## AI use in this step
-<Gemini · coding system · just for some help>
+Gemini: structure 

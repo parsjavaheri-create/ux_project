@@ -11,7 +11,9 @@ Figma design file: https://www.figma.com/design/UMzLKJgizUMUy6qt9gWAzW/UX-projec
 
 FigJam research board: https://www.figma.com/board/xuv5HA3dU7vgrC1PGWlZT1/UX-Project?node-id=0-1&t=MPBm70rzQr9rxnun-1
 
-Prototype: <iframe style="border: 1px solid rgba(0, 0, 0, 0.1);" width="800" height="450" src="https://embed.figma.com/proto/UMzLKJgizUMUy6qt9gWAzW/UX-project?node-id=1-2&p=f&viewport=164%2C125%2C0.35&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1%3A2&page-id=0%3A1&embed-host=share" allowfullscreen></iframe>
+Prototype: 
+
+<iframe style="border: 1px solid rgba(0, 0, 0, 0.1);" width="800" height="450" src="https://embed.figma.com/proto/UMzLKJgizUMUy6qt9gWAzW/UX-project?node-id=1-2&p=f&viewport=164%2C125%2C0.35&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1%3A2&page-id=0%3A1&embed-host=share" allowfullscreen></iframe>
 
 ## The idea in one sentence
 This app helps you and your friends find your favorite movie for your movie night.
